@@ -1,8 +1,8 @@
-<p align="center"><img src="https://raw.githubusercontent.com/huiyoudefish/huiyoudefish/main/assets/profile-banner.svg" width="100%" alt="Build. Verify. Iterate. | AI Applications · Software QA · Game Prototypes" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/huiyoudefish-create/huiyoudefish-create/main/assets/profile-banner.svg" width="100%" alt="Build. Verify. Iterate. | AI Applications · Software QA · Game Prototypes" /></p>
 
 <h2 align="center">你好，我是洄游的鱼 👋</h2>
 <p align="center"><b>AI 应用开发 · 软件测试 · 独立游戏原型</b><br/>2027 届本科生，喜欢把想法变成可运行、可验证的项目。</p>
-<p align="center"><a href="https://github.com/huiyoudefish"><b>主账号 / Main profile</b></a>　|　<a href="https://huiyoudefish.github.io/resume/portfolio.html"><b>作品集 / Portfolio</b></a>　|　<a href="https://gitee.com/fish-of-memories"><b>Gitee</b></a></p>
+<p align="center"><a href="https://github.com/huiyoudefish"><b>旧账号 / Previous profile</b></a>　|　<a href="https://huiyoudefish.github.io/resume/portfolio.html"><b>作品集 / Portfolio</b></a>　|　<a href="https://gitee.com/fish-of-memories"><b>Gitee</b></a></p>
 
 ## 📌 关于我 / About me
 
@@ -14,15 +14,15 @@
 
 ## 🛠️ 工具箱 / Toolkit
 
-![Python](https://raw.githubusercontent.com/huiyoudefish/huiyoudefish/main/assets/python.svg) ![pytest](https://raw.githubusercontent.com/huiyoudefish/huiyoudefish/main/assets/pytest.svg) ![Selenium](https://raw.githubusercontent.com/huiyoudefish/huiyoudefish/main/assets/selenium.svg) ![Appium](https://raw.githubusercontent.com/huiyoudefish/huiyoudefish/main/assets/appium.svg) ![API](https://raw.githubusercontent.com/huiyoudefish/huiyoudefish/main/assets/api.svg)
+![Python](https://raw.githubusercontent.com/huiyoudefish-create/huiyoudefish-create/main/assets/python.svg) ![pytest](https://raw.githubusercontent.com/huiyoudefish-create/huiyoudefish-create/main/assets/pytest.svg) ![Selenium](https://raw.githubusercontent.com/huiyoudefish-create/huiyoudefish-create/main/assets/selenium.svg) ![Appium](https://raw.githubusercontent.com/huiyoudefish-create/huiyoudefish-create/main/assets/appium.svg) ![API](https://raw.githubusercontent.com/huiyoudefish-create/huiyoudefish-create/main/assets/api.svg)
 
-![LLM Agent](https://raw.githubusercontent.com/huiyoudefish/huiyoudefish/main/assets/llm.svg) ![MCP](https://raw.githubusercontent.com/huiyoudefish/huiyoudefish/main/assets/mcp.svg) ![SQL](https://raw.githubusercontent.com/huiyoudefish/huiyoudefish/main/assets/data.svg) ![Vue / ECharts](https://raw.githubusercontent.com/huiyoudefish/huiyoudefish/main/assets/web.svg) ![Godot](https://raw.githubusercontent.com/huiyoudefish/huiyoudefish/main/assets/game.svg) ![Git / CI](https://raw.githubusercontent.com/huiyoudefish/huiyoudefish/main/assets/git.svg)
+![LLM Agent](https://raw.githubusercontent.com/huiyoudefish-create/huiyoudefish-create/main/assets/llm.svg) ![MCP](https://raw.githubusercontent.com/huiyoudefish-create/huiyoudefish-create/main/assets/mcp.svg) ![SQL](https://raw.githubusercontent.com/huiyoudefish-create/huiyoudefish-create/main/assets/data.svg) ![Vue / ECharts](https://raw.githubusercontent.com/huiyoudefish-create/huiyoudefish-create/main/assets/web.svg) ![Godot](https://raw.githubusercontent.com/huiyoudefish-create/huiyoudefish-create/main/assets/game.svg) ![Git / CI](https://raw.githubusercontent.com/huiyoudefish-create/huiyoudefish-create/main/assets/git.svg)
 
 ## 🚀 精选项目 / Selected projects
 
 <table>
-<tr><td width="45%"><a href="https://huiyoudefish.github.io/resume/portfolio.html#ecopulse"><img src="https://raw.githubusercontent.com/huiyoudefish/resume/main/evidence/aqi-trend.png" width="100%" alt="EcoPulse 历史缺测趋势" /></a></td><td valign="top"><h3>EcoPulse · 环境数据质量与可视化</h3>毕业设计 / Flask · Vue · ECharts · SQLite<br/><br/>历史观测、缺测提示、统计口径可追溯与业务工作台；新业务版待完整测试。<br/><br/><a href="https://huiyoudefish.github.io/resume/portfolio.html#ecopulse">查看案例 →</a></td></tr>
-<tr><td width="45%"><a href="https://huiyoudefish.github.io/resume/portfolio.html#tucheng"><img src="https://raw.githubusercontent.com/huiyoudefish/resume/main/evidence/tucheng-street.png" width="100%" alt="土城2.0 3D 街区原型" /></a></td><td valign="top"><h3>《土城 2.0》· 原创游戏原型</h3>个人制作 / Godot · Blender · AI 协作<br/><br/>从 2D Demo 到实时 3D 人物与城镇，围绕移动手感、转向、急停和缺陷复现开展迭代。<br/><br/><a href="https://huiyoudefish.github.io/resume/portfolio.html#tucheng">查看案例 →</a></td></tr>
+<tr><td width="45%"><a href="https://huiyoudefish.github.io/resume/portfolio.html#ecopulse"><img src="https://raw.githubusercontent.com/huiyoudefish-create/huiyoudefish-create/main/assets/aqi-trend.png" width="100%" alt="EcoPulse 历史缺测趋势" /></a></td><td valign="top"><h3>EcoPulse · 环境数据质量与可视化</h3>毕业设计 / Flask · Vue · ECharts · SQLite<br/><br/>历史观测、缺测提示、统计口径可追溯与业务工作台；新业务版待完整测试。<br/><br/><a href="https://huiyoudefish.github.io/resume/portfolio.html#ecopulse">查看案例 →</a></td></tr>
+<tr><td width="45%"><a href="https://huiyoudefish.github.io/resume/portfolio.html#tucheng"><img src="https://raw.githubusercontent.com/huiyoudefish-create/huiyoudefish-create/main/assets/tucheng-street.png" width="100%" alt="土城2.0 3D 街区原型" /></a></td><td valign="top"><h3>《土城 2.0》· 原创游戏原型</h3>个人制作 / Godot · Blender · AI 协作<br/><br/>从 2D Demo 到实时 3D 人物与城镇，围绕移动手感、转向、急停和缺陷复现开展迭代。<br/><br/><a href="https://huiyoudefish.github.io/resume/portfolio.html#tucheng">查看案例 →</a></td></tr>
 </table>
 
 | 更多实践 | 内容 |
