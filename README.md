@@ -6,11 +6,11 @@
 
 ## 📌 关于我 / About me
 
-我更关注 AI 如何帮助软件从需求走到可用产品，而不只是生成一段代码。
+我更关注 AI 如何帮助软件从需求走到可用产品，而不只是生成一段代码。已将学习、开发中的两个真实痛点做成轻量开源工具：TaskReady 和 API Scout。
 
 - **AI 应用与协作研发**：实践 LLM Agent、MCP 工具调用、提示词迭代、多模型任务分工与交接；明确任务边界，并通过代码差异及独立复核判断输出质量。
-- **软件质量与工程基础**：学习 HTTP/JSON、功能与接口测试，实践 Python、pytest、Selenium、Page Object、数据库核对、Git 和 CI；已搭建 Appium / ADB 环境。
-- **原型到交付**：以接口测试工具、毕业设计及交互原型为载体，负责需求定义、方案取舍、亲手体验与阶段验收；代码实现与部分复核由 AI 协助。
+- **软件质量与工程基础**：已学习接口测试核心课程内容，正在补充 HTTP 抓包与日志分析；实践 Python、pytest、Selenium、Page Object、数据库核对、Git 与 CI，已搭建 Appium / ADB 环境。
+- **原型到交付**：以两款开源工程工具、毕业设计及交互原型为载体，负责需求定义、方案取舍、亲手体验与阶段验收；代码实现与部分复核由 AI 协助。
 
 ## 🛠️ 工具箱 / Toolkit
 
@@ -19,7 +19,8 @@
 ## 🚀 精选工程案例 / Selected projects
 
 <table>
-<tr><td width="45%"><a href="https://huiyoudefish.github.io/resume/portfolio.html#api-scout"><img src="https://raw.githubusercontent.com/huiyoudefish-create/huiyoudefish-create/main/assets/api-scout.svg" width="100%" alt="API Scout 流程示意及阶段性测试记录" /></a></td><td valign="top"><h3>API Scout · AI 辅助接口测试与质量验证工具</h3>Python · pytest · Tkinter · PyInstaller · 多 AI 协作<br/><br/>从合成样本、接口目录、人工确认到本机执行与报告，形成可复验的测试闭环。本人定义产品范围与验收，AI 协助实现和独立复核；现已有 Windows 便携试用版。<br/><br/><b>开发机证据：</b>205项回归（201通过、4平台跳过），8条固定接口用例实际通过；约31.7 MB。<br/><br/><b>AI 协作：</b>GPT、Codex、DSH（辅助理解及验收）<br/><br/><a href="https://huiyoudefish.github.io/resume/portfolio.html#api-scout">查看交付与测试案例 →</a></td></tr>
+<tr><td width="45%"><a href="https://github.com/huiyoudefish-create/taskready"><img src="https://raw.githubusercontent.com/huiyoudefish-create/taskready/5ba25ae97e3c0c3265478754efe578e6d37c8caa/docs/preset.png" width="100%" alt="TaskReady 合成预设真实截图" /></a></td><td valign="top"><h3>TaskReady · 任务级环境就绪检查</h3>Python · Tkinter · JSON · 环境诊断<br/><br/>针对缺依赖、版本冲突与开工准备耗时，提供七个内置模板、六个自定义任务预设、只读检查、JSON 导入与显式确认后新文件导出、中英文高清界面。本人提出需求、确定安全边界、优先级及验收条件，组织 AI 工具协作开发与独立复核，并实际体验反馈。<br/><br/><b>MIT 公开源码：</b>152 项开发机回归：151 通过、1 项系统权限跳过；独立公开源码实际启动与合成流程复验通过。<br/><br/><b>AI 协作：</b>GPT、Codex<br/><br/><a href="https://github.com/huiyoudefish-create/taskready">查看公开源码及运行截图 →</a></td></tr>
+<tr><td width="45%"><a href="https://github.com/huiyoudefish-create/api-scout-open"><img src="https://raw.githubusercontent.com/huiyoudefish-create/api-scout-open/c9f965b5f469c9b212480a3f003cf5bafe74feb9/docs/screenshots/03-report-eight-pass.png" width="100%" alt="API Scout 合成接口报告八条通过" /></a></td><td valign="top"><h3>API Scout · AI 辅助接口测试与质量验证</h3>Python · pytest · Tkinter · HTTP/JSON<br/><br/>从合成样本、接口目录、人工确认到本机执行与报告，形成可复验测试闭环；支持中英文、新手说明与专业 JSON 视图。本人提出需求、确定安全边界、优先级及验收条件，组织 AI 工具协作开发与独立复核，并实际体验反馈。<br/><br/><b>MIT 公开源码：</b>公开源码自测 3/3，含 8 条固定合成接口用例；后续通用导入、受控执行及成品验收在内部迭代中。<br/><br/><b>AI 协作：</b>GPT、Codex、DSH（辅助理解及验收）<br/><br/><a href="https://github.com/huiyoudefish-create/api-scout-open">查看公开源码及运行截图 →</a></td></tr>
 <tr><td width="45%"><a href="https://huiyoudefish.github.io/resume/portfolio.html#ecopulse"><img src="https://raw.githubusercontent.com/huiyoudefish-create/huiyoudefish-create/main/assets/aqi-trend.png" width="100%" alt="EcoPulse 缺测趋势及数据质量截图" /></a></td><td valign="top"><h3>EcoPulse · 环境数据质量与可视化平台</h3>毕业设计 / Flask · Vue · ECharts · SQLite<br/><br/>围绕历史数据缺测、来源可追溯、统计口径和业务工作台展开质量验证；旧版保留数据一致性与 UI 对照证据，新业务版待完整测试。<br/><br/><b>AI 协作：</b>GPT、DSH、Codex<br/><br/><a href="https://huiyoudefish.github.io/resume/portfolio.html#ecopulse">查看数据质量案例 →</a></td></tr>
 <tr><td width="45%"><a href="https://huiyoudefish.github.io/resume/portfolio.html#tucheng"><img src="https://raw.githubusercontent.com/huiyoudefish-create/huiyoudefish-create/main/assets/tucheng-street.png" width="100%" alt="Godot 3D交互研发原型" /></a></td><td valign="top"><h3>《土城 2.0》· AI 协作式交互研发原型</h3>Godot · Blender · GDScript · AI 工程实践<br/><br/>我将交互目标拆成场景布局、模型接入、人物控制及回归任务，明确验收条件，协调 AI 实现；通过复现走跑漂移、急停掉头等问题，验证迭代效果。它是复杂交互软件研发与质量管理的练习，不是单纯的游戏体验记录。<br/><br/><b>AI 协作：</b>GPT、DSH、Codex、Gemini、Antigravity、WorkBuddy<br/><br/><a href="https://huiyoudefish.github.io/resume/portfolio.html#tucheng">查看协作研发及缺陷案例 →</a></td></tr>
 </table>
@@ -39,16 +40,17 @@
 
 | 证据 | 说明 |
 |:---:|---|
-| **201 + 4** | API Scout Windows 开发机205项回归：201通过、4平台跳过；真实便携包已验证 |
+| **151 + 1** | TaskReady 新版开发机152项回归，151通过、1权限跳过 |
+| **8 / 8** | API Scout 公开首版固定合成接口用例通过；源码自测3/3 |
 | **18 / 24** | 旧 EcoPulse 缺测日 AQI 有效小时，保留缺口不补零 |
 | **8 / 8** | 旧 EcoPulse Web UI 端到端用例通过 |
 | **857** | 3D交互历史走跑有效采样数，非测试用例数 |
 
-> API Scout 目前为内部合成试用版，尚无真实模型接入、任意外部接口支持、完整换机验收或公开发行。以上是团队 AI 协作研发及阶段性独立复核记录，并非个人独立编写全部代码或当前版本全量验收。私有源码、运行报告、原始数据与凭据不公开。
+> 两款工具均提供独立 MIT 公开源码。仅一台 Windows / CPython 3.14.4 / Tk 实机验证；不执行项目、不安装或自动替换环境、不连接设备或外部服务；READY 仅代表本次有限检查通过。公开首版限固定离线合成场景，不接真实模型或任意外部 API；升级版 Windows 成品验收及二进制再分发核查尚未完成。 各数字为阶段性独立复核，不将 AI 辅助成果写成个人独立手写。
 
 ## 🌱 正在学习 / Learning
 
-- 从功能、接口和自动化测试逐步深入 AI 应用开发。
+- 已学习接口测试核心课程内容，正在补充 HTTP 抓包与日志分析；Appium / ADB 环境已搭建，后续继续学习性能、功能测试及 App 自动化，逐步向 AI 应用与全栈开发深入。
 - 关注工具调用、输出验证、异常处理、工程化交付和可复现评估。
 
 <p align="center"><sub>Build thoughtfully. Verify carefully. Keep improving. 🐟</sub></p>
